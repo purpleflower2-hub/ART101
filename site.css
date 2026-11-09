@@ -1,7 +1,15 @@
+
+/* BODY */
+
 body {
     background: #7ee5d9;
     padding: 50px;
+    font-size: small;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
+
+
+/* HEADINGS */
 
 h1,
 h2,
@@ -10,27 +18,34 @@ h3 {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+
+/* IMAGES */
+
 img {
     width: 200px;
 }
 
-body {
-    font-size: small;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-}
+
+/* MAIN PAGE */
 
 #page {
     max-width: 900px;
-    margin: 0 auto 0 auto;
+    margin: 0 auto;
     background: lightpink;
     padding: 20px;
 }
 
+
+/* TOP SECTION */
+
 .top-section {
-    display:flex
-    gap: 30px
-    align items
+    display: flex;
+    gap: 30px;
+    align-items: center;
 }
+
+
+/* INTRODUCTION */
 
 #introduction {
     background: whitesmoke;
@@ -49,6 +64,9 @@ body {
     line-height: 1.5;
 }
 
+
+/* PROFILE */
+
 .profile {
     text-align: center;
     flex: 1;
@@ -56,12 +74,16 @@ body {
 
 .profile img {
     width: 220px;
+    max-width: 100%;
     border-radius: 12px;
 }
 
 .profile p {
     font-size: 90%;
 }
+
+
+/* NAVIGATION */
 
 .navigation {
     background: palegoldenrod;
@@ -71,20 +93,78 @@ body {
 
 .navigation h2 {
     margin-top: 0;
+    text-align: center;
 }
 
-.navigation li {
-    margin-bottom: 8px;
+
+/* NAVIGATION COLUMNS */
+
+.nav-columns {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 20px;
 }
+
+
+/* INDIVIDUAL LISTS */
+
+.nav-list {
+    text-align: left;
+}
+
+.nav-list h3 {
+    text-align: center;
+    font-size: 24px;
+}
+
+.nav-list ol {
+    padding-left: 25px;
+}
+
+.nav-list li {
+    margin-bottom: 12px;
+}
+
+
+/* NAVIGATION LINKS */
 
 .navigation a {
     font-weight: bold;
     color: black;
-
+    text-decoration: none;
 }
 
-a:hover {
-  background-color: purple;
-  font-size: 20px;
-  color: lightblue;
+
+/* HOVER EFFECT */
+
+.navigation a:hover {
+    background-color: purple;
+    color: lightblue;
+    text-decoration: underline;
+}
+
+
+/* SMALL SCREENS */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .top-section {
+        flex-direction: column;
+    }
+
+    .nav-columns {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav-list {
+        width: 80%;
+    }
+
 }

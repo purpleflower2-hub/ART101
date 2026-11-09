@@ -1,0 +1,76 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Inside the Stable</title>
+
+    <link href="env06.css" rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="env06.js" defer></script>
+</head>
+
+<body>
+
+    <!-- stable environment -->
+
+    <div id="scene">
+
+        <img id="background" src="horsestable.int.png">
+
+        <!-- interactive objects -->
+
+    <!-- lanterns -->
+
+<img id="lantern-left" src="barn light.png">
+
+<img id="lantern-right" src="barn light.png">
+
+<!-- darkness overlay -->
+
+<div id="darkness"></div>
+
+        <!-- left shutter -->
+<img id="shutter-left" src="shutters.png">
+
+<!-- right shutter -->
+<img id="shutter-right" src="shutters.png">
+
+        <img id="horseshoe" src="horseshoe.png">
+
+        <img id="hay" src="hay.png">
+
+        <img id="key" src="key.png">
+
+        <!-- hover text -->
+
+        <p id="hover-text"></p>
+
+        <!-- opening dialogue -->
+
+        <div id="introduction">
+
+            <h1 id="welcome">Inside the Stable</h1>
+
+            <h2>You hit your head a minute ago, are you okay?</h2>
+
+            <button id="move-on">Yes</button>
+
+            <button id="ask-question">Where am I?</button>
+
+        </div>
+
+        <div id="environment-output"></div>
+
+        <!-- horseshoe closeup -->
+
+        <img id="horseshoe-closeup"
+             src="horseshoe.png"
+             style="display: none;">
+
+    </div>
+
+</body>
+</html>
