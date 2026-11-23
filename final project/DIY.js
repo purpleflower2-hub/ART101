@@ -2,16 +2,8 @@ $("#easel").click(function() {
     window.location.href = "painting.html";
 });
 
-$("#pillar").click(function() {
-    window.location.href = "painting.html";
-});
-
-$("#pillar2").click(function() {
-    window.location.href = "painting.html";
-});
-
 $("#table").click(function() {
-    window.location.href = "painting.html";
+    window.location.href = "sculpting.html";
 });
 
 

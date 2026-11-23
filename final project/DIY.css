@@ -13,6 +13,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    pointer-events: none;
     z-index: 0;
 }
 
@@ -29,7 +30,6 @@
 /* light */
 #light {
     position: absolute;
-    bottom: 10;
     left: 42%;
     width: 15%;
     z-index: 3;
@@ -87,7 +87,6 @@
     position: absolute;
     inset: 0;
     background: rgba(0, 0, 0, 0.7);
-    pointer-events: none;
     z-index: 4;
     display: none;
 }
