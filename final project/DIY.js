@@ -24,7 +24,7 @@ $("#light").hover(
             $("#hover-text").text("Turn On the Lights");
         }
 
-        $(this).css("filter", "brightness(1)");
+        $(this).css("filter", "drop-shadow(0 0 12px rgba(200, 140, 40, 0.8))");
 
     },
 
@@ -64,7 +64,7 @@ $("#easel").hover(
 
         $("#hover-text").text("Paint");
 
-        $(this).css("filter", "brightness(1) drop-shadow(0 0 15px white)");
+        $(this).css("filter", "brightness(1) drop-shadow(0 0 8px rgba(200, 140, 40, 0.8))");
 
     },
 
@@ -78,38 +78,15 @@ $("#easel").hover(
 
 );
 
-// hover over second easel
+// hover over door
 
-$("#easel2").hover(
-
-    function() {
-
-        $("#hover-text").text("Draw");
-
-        $(this).css("filter", "brightness(1) drop-shadow(0 0 15px white)");
-
-    },
+$("#door").hover(
 
     function() {
 
-        $("#hover-text").text("");
+        $("#hover-text").text("See Gallery Works");
 
-        $(this).css("filter", "");
-
-    }
-
-);
-
-
-// hover over table
-
-$("#table").hover(
-
-    function() {
-
-        $("#hover-text").text("Smush clay");
-
-        $(this).css("filter", "brightness(1) drop-shadow(0 0 15px white)");
+        $(this).css("filter", "brightness(1) drop-shadow(0 0 10px rgba(53, 40, 16, 0.85))");
 
     },
 

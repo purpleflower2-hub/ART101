@@ -1,3 +1,4 @@
+
 let count = 0;
 
 let buttonCreature = {
@@ -7,24 +8,24 @@ let buttonCreature = {
     moods: ["sleepy", "restless", "glowing", "afraid", "angry", "confused", "haunted"]
 };
 
-$("#needy-button").click(function () {
+// click button to awaken Phantom
+
+$("#needy-button").click(function() {
 
     count = count + 1;
 
-    let arrayPosition = count - 1;
+    // repeat moods after the last one
+    let moodIndex = (count - 1) % buttonCreature.moods.length;
 
-    let currentMood = buttonCreature.moods[arrayPosition];
+    let currentMood = buttonCreature.moods[moodIndex];
 
-   let message = "<p>You clicked me " + count + " times.</p>";
-   message = message + "<p>You have awakened " + buttonCreature.name + ".</p>";
-   message = message + "<p>He is feeling " + currentMood + ".</p>";
-message = message + "<p>A majestic creature. he is a " + buttonCreature.species + "</p>";
-message = message + "<p>His favorite food is " + buttonCreature.favoriteFood + ".</p>";
+    // display creature information
+    let message = "<p>You clicked me " + count + " times.</p>";
+    message = message + "<p>You have awakened " + buttonCreature.name + ".</p>";
+    message = message + "<p>He is feeling " + currentMood + ".</p>";
+    message = message + "<p>A majestic creature. He is a " + buttonCreature.species + ".</p>";
+    message = message + "<p>His favorite food is " + buttonCreature.favoriteFood + ".</p>";
 
     $("#output").html(message);
-
-    console.log(count);
-    console.log(arrayPosition);
-    console.log(currentMood);
 
 });
