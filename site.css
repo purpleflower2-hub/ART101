@@ -168,3 +168,64 @@ img {
     }
 
 }
+
+
+/* final environment section */
+
+.final-environment {
+    text-align: center;
+    margin: 50px auto 30px;
+    padding: 40px 25px;
+    border-top: 1px solid #a68b65;
+}
+
+
+/* final environment description */
+
+.final-environment p {
+    max-width: 550px;
+    margin: 15px auto 30px;
+    line-height: 1.6;
+}
+
+
+/* final environment button */
+
+#final-button {
+    display: inline-block;
+
+    padding: 18px 45px;
+
+    background-color: #74245c;
+    color: antiquewhite;
+
+    font-size: 24px;
+    text-decoration: none;
+    letter-spacing: 2px;
+
+    border: 2px solid #a68b65;
+    border-radius: 5px;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+
+/* final environment button hover */
+
+#final-button:hover {
+    background-color: rgb(165, 150, 85);
+    color: antiquewhite;
+
+    transform: scale(1.05);
+
+    box-shadow: 0 0 20px rgba(166, 139, 101, 0.7);
+}
+
+
+/* final environment button click */
+
+#final-button:active {
+    transform: scale(0.98);
+}

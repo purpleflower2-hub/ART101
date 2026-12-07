@@ -1,0 +1,105 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Stable Corridor</title>
+
+    <link href="env08.css" rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="env08.js" defer></script>
+</head>
+
+<body>
+
+    <!-- stable corridor -->
+
+    <div id="scene">
+
+        <!-- background -->
+
+        <img id="background" src="stable.corridor.jpg">
+
+
+        <!-- interactive areas -->
+
+        <div id="hay-area"></div>
+
+        <div id="back-opening"></div>
+
+        <div id="stall-area"></div>
+
+
+        <!-- hidden alien orb -->
+
+        <img id="alien-orb"
+             src="alien-orb.png"
+             style="display: none;">
+
+
+        <!-- darkness overlay -->
+
+        <div id="darkness" style="display: none;"></div>
+
+
+        <!-- red overlay during attack -->
+
+        <div id="alarm-overlay" style="display: none;"></div>
+
+
+        <!-- red eyed zombie horses -->
+
+        <img id="zombie-horse1"
+             src="zombie-horse1.png"
+             style="display: none;">
+
+
+        <!-- green alien horse -->
+
+        <img id="zombie-horse2"
+             src="zombie-horse2.png"
+             style="display: none;">
+
+
+        <!-- hover text -->
+
+        <p id="hover-text"></p>
+
+
+        <!-- opening dialogue -->
+
+        <div id="introduction">
+
+            <h1>The Stable Corridor</h1>
+
+            <h2>Something doesn't feel right...</h2>
+
+            <button id="move-on" type="button">
+                Keep Going
+            </button>
+
+        </div>
+
+
+        <!-- environment dialogue -->
+
+        <div id="environment-output"></div>
+
+
+        <!-- escape button -->
+
+        <button id="escape-button"
+                type="button"
+                style="display: none;">
+            RUN
+        </button>
+
+    </div>
+
+</body>
+
+</html>
